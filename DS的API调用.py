@@ -12,7 +12,7 @@ response = client.chat.completions.create(
     model="deepseek-flash",#模型名
     messages=[
         {"role": "system", "content": "You are a helpful assistant"},
-        {"role": "user", "content": "Hello"},#content后面写提示词
+        {"role": "user", "content": prompt},#content后面写提示词
     ],
     stream=False,
     reasoning_effort="high",
