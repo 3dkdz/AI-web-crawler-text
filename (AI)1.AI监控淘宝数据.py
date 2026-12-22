@@ -27,7 +27,7 @@ prompt = f"""
 """
 
 client = OpenAI(
-    api_key=os.getenv("我的大肥鱼2号"),#apikey
+    api_key=os.getenv("DS_api key"),#apikey
     base_url="https://api.deepseek.com",
 )
 
