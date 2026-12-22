@@ -1,7 +1,7 @@
 import requests
 
-url = 'http://127.0.0.1:3010'#地址
-key = 'cdk'#密码
+url = '桥接服务地址'#地址
+key = '桥接密码'#密码
 question = '你是？'#任务
 
 condition = {
